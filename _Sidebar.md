@@ -1,6 +1,5 @@
 # Overview
-[Overview][Overview]
-
+### [Quick Start][Overview]
 [How It Works][HowItWorks]
 
 [Overview]: https://github.com/Opnix/SMBBM-Custom-Character-Loader/wiki/Overview
