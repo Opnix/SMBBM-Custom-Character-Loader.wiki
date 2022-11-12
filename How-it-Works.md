@@ -1,5 +1,5 @@
 ## Contents
-[Game States](https://github.com/Opnix/SMBBM-Custom-Character-Loader/wiki/How-it-Works#game-states)
+[Game States](#game-states)
 
 ## Game States
 The mod functions by performing specific tasks depending on the current unity scene.
