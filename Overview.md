@@ -16,7 +16,7 @@ A mod for Super Monkey Ball: Banana Mania. This mod adds the ability to add cust
 
 ### Adding Characters
 * Each custom character comes with 2 files. These files must have the same name.               
-![image](https://user-images.githubusercontent.com/94324518/201496920-79d73887-0a86-40e1-9bde-e26db74e0e01.png)
+![image](https://user-images.githubusercontent.com/94324518/201497162-25cbdcc7-5196-450a-a575-844b6272a5aa.png)
   * An Asset Bundle (knuckles): contains all the unity character stuff
   * A Json File (knuckles.json): contains the display name of the custom character             
 ![image](https://user-images.githubusercontent.com/94324518/201496956-16d1345f-8162-47f2-84ef-3c9793057356.png)
