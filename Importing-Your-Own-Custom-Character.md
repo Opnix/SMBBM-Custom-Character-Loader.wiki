@@ -22,7 +22,7 @@
 (If the git URL isn't working, you can download it from their [GitHub](https://github.com/Unity-Technologies/AssetBundles-Browser/releases) then `add the package from disk` to install it)
 
 ## Parts of an Asset Bundle
-A character's asset bundle is made up of a few key parts (Please blame VR-chat for knuckles. It was the most compatible unity thing I could find with animations)
+A character's asset bundle is made up of a few key parts (That cursed knuckles was the most compatible unity thing I could find with animations)
 * **character.prefab:** A prefab containing the character game object that the player will be controlling in-game                                
 _The Prefab Must Be Named `character.prefab`, but the names of anything inside the prefab doesn't matter_
 ![image](https://user-images.githubusercontent.com/94324518/201502129-b36ed041-c276-4295-9ef5-7bc80ec8a985.png)
