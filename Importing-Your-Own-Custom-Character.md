@@ -21,5 +21,12 @@
 6. Install the [Asset Bundle Browser Tool](https://docs.unity3d.com/Manual/AssetBundles-Browser.html) to your project via package manager        
 (If the git URL isn't working, you can download it from their [GitHub](https://github.com/Unity-Technologies/AssetBundles-Browser/releases) then `add the package from disk` to install it)
 
-## Creating An Asset Bundle
-![image](https://user-images.githubusercontent.com/94324518/201500955-02b09e12-8a97-4fef-9f34-3584a73985cc.png)
+## Parts of an Asset Bundle
+A character's asset bundle is made up of a few key parts (Please blame VR-chat for knuckles. It was the most compatible unity thing I could find with animations)
+* **character.prefab:** A prefab containing the character game object that the player will be controlling in-game                                
+_The Prefab Must Be Named `character.prefab`, but the names of anything inside the prefab doesn't matter_
+![image](https://user-images.githubusercontent.com/94324518/201502129-b36ed041-c276-4295-9ef5-7bc80ec8a985.png)
+   * Skinned Mesh Renderer:
+   * Material: 
+   * Animator: 
+* **
