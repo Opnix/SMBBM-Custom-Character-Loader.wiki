@@ -22,9 +22,12 @@
 (If the git URL isn't working, you can download it from their [GitHub](https://github.com/Unity-Technologies/AssetBundles-Browser/releases) then `add the package from disk` to install it)
 
 ## Parts of an Asset Bundle
-This example's 3d model and animations are from [Wardd's VR-Chat model (.fbx)](https://sketchfab.com/3d-models/ugandan-knuckles-d6d71193eaf7498e81d84ec10eb2b576). I have no clue how to create any of those things so I'm grateful its free (:
-
-![image](https://user-images.githubusercontent.com/94324518/201505159-473fadee-2b9c-4a37-8476-418a29e5e992.png)
+This example's 3d model and animations are from [Wardd's VR-Chat model (.fbx)](https://sketchfab.com/3d-models/ugandan-knuckles-d6d71193eaf7498e81d84ec10eb2b576). I have no clue how to animate so I'm grateful this model is free (:
+                  
+In your unity project you can see if an item is in an asset bundle by looking at the bottom right corner of the window.
+![image](https://user-images.githubusercontent.com/94324518/201505469-9645bb1d-b9d9-4709-8c5d-f4955749ebf6.png)                   
+Or by selecting the menu Window -> AssetBundle Browser                     
+![image](https://user-images.githubusercontent.com/94324518/201505512-d5d03d53-17e0-4f77-9996-53b00378898b.png)
 
 * ### character.prefab
      A prefab containing the character game object that the player will be controlling in-game                                
