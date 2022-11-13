@@ -1,4 +1,6 @@
 ## Contents
+[Creating An Asset Bundle](#creating-the-asset-bundle)
+
 
 ## Setup Unity Project
 1. Download and Install [Unity Hub](https://unity.com/)
@@ -18,4 +20,5 @@
 6. Install the [Asset Bundle Browser Tool](https://docs.unity3d.com/Manual/AssetBundles-Browser.html) to your project via package manager        
 (If the git URL isn't working, you can download it from their [GitHub](https://github.com/Unity-Technologies/AssetBundles-Browser/releases) then `add the package from disk` to install it)
 
-## Parts of a Character
+## Creating An Asset Bundle
+![image](https://user-images.githubusercontent.com/94324518/201500955-02b09e12-8a97-4fef-9f34-3584a73985cc.png)
