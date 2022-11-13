@@ -22,12 +22,31 @@
 (If the git URL isn't working, you can download it from their [GitHub](https://github.com/Unity-Technologies/AssetBundles-Browser/releases) then `add the package from disk` to install it)
 
 ## Parts of an Asset Bundle
-A character's asset bundle is made up of a few key parts (That cursed knuckles was the most compatible unity thing I could find with animations)
-* **character.prefab:** A prefab containing the character game object that the player will be controlling in-game                                
-_The requirements for the `character.prefab` are that it must contain the components listed below and the Prefab itself must be named `character.prefab`_
+This example's 3d model and animations are from [Wardd's VR-Chat model (.fbx)](https://sketchfab.com/3d-models/ugandan-knuckles-d6d71193eaf7498e81d84ec10eb2b576). I have no clue how to create any of those things so I'm grateful its free (:
+
+![image](https://user-images.githubusercontent.com/94324518/201505159-473fadee-2b9c-4a37-8476-418a29e5e992.png)
+
+* ### character.prefab
+     A prefab containing the character game object that the player will be controlling in-game                                
+     _The requirements for the `character.prefab` are that it must contain the components listed below and the Prefab itself must be named `character.prefab`_
 ![image](https://user-images.githubusercontent.com/94324518/201502129-b36ed041-c276-4295-9ef5-7bc80ec8a985.png)
    * Animator (component of character): I've provided an animator inside the `animations` folder that contains all the animation states a character can have. Any states you don't end up using you should delete from the animator or else your character will t-pose during those animation states.
 ![image](https://user-images.githubusercontent.com/94324518/201503742-b49b6b50-5996-4eaa-be21-4851adb597e6.png)
+      * Once you've created some animations for your character, select the animation state you'd like to assign and drag/drop your animation into it.
+![image](https://user-images.githubusercontent.com/94324518/201504026-5dee8c30-2c81-4701-ad4e-5b7bbf3b666e.png)
    * Skinned Mesh Renderer (component of Cube): Must use a `Skinned Mesh Renderer` for the mesh 3D model
-   * Material (component of Cube): Character's skin texture. The mod will replace the shader with the one used in the game.
-* **
+   * Material (component of Cube): Character's skin texture. The mod will replace the shader with the one used in the game
+
+* ### banner (Sprite):                      
+     Located in the `Pictures` folder. This is the Large character image that is displayed during character select                         
+     _The requirements for `banner` is that it must be named `banner` and of type `Sprite (2D and UI)`_               
+![image](https://user-images.githubusercontent.com/94324518/201504885-a1d6f873-3ec0-4c82-bb59-682cc8e7916e.png)                       
+![image](https://user-images.githubusercontent.com/94324518/201504873-c8c7b059-db4a-455e-84ff-e36108489dc0.png)
+
+* ### icon (Sprite):        
+     Located in the `Pictures` folder. This is the small character image that is used for the character select grid during character select                         
+     _The requirements for `icon` is that it must be named `icon` and of type `Sprite (2D and UI)`_
+
+* ### pause (Sprite):        
+     Located in the `Pictures` folder. This is the image during the pause screen (Not Implemented)                         
+     _The requirements for `pause` is that it must be named `pause` and of type `Sprite (2D and UI)`_
