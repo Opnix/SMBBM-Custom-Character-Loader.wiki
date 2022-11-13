@@ -1,6 +1,6 @@
 ## Contents
 [Setup Unity Project](#setup-unity-project)                                                     
-[Creating An Asset Bundle](#creating-an-asset-bundle)
+[Parts of an Asset Bundle](#Parts-of-an-asset-bundle)
 
 
 ## Setup Unity Project
