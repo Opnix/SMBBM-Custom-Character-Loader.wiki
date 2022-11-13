@@ -22,13 +22,7 @@
 (If the git URL isn't working, you can download it from their [GitHub](https://github.com/Unity-Technologies/AssetBundles-Browser/releases) then `add the package from disk` to install it)
 
 ## Parts of an Asset Bundle
-This example's 3d model and animations are from [Wardd's VR-Chat model (.fbx)](https://sketchfab.com/3d-models/ugandan-knuckles-d6d71193eaf7498e81d84ec10eb2b576). I have no clue how to animate so I'm grateful this model is free (:
-                  
-In your unity project you can see if an item is in an asset bundle by looking at the bottom right corner of the window.
-![image](https://user-images.githubusercontent.com/94324518/201505469-9645bb1d-b9d9-4709-8c5d-f4955749ebf6.png)                   
-Or by selecting the menu Window -> AssetBundle Browser                     
-![image](https://user-images.githubusercontent.com/94324518/201505512-d5d03d53-17e0-4f77-9996-53b00378898b.png)
-
+This example's 3d model and animations are from [Wardd's VR-Chat model (.fbx)](https://sketchfab.com/3d-models/ugandan-knuckles-d6d71193eaf7498e81d84ec10eb2b576). I have no clue how to animate so I'm grateful this model is free (:                     
 * ### character.prefab
      A prefab containing the character game object that the player will be controlling in-game                                
      _The requirements for the `character.prefab` are that it must contain the components listed below and the Prefab itself must be named `character.prefab`_
@@ -53,3 +47,10 @@ Or by selecting the menu Window -> AssetBundle Browser
 * ### pause (Sprite):        
      Located in the `Pictures` folder. This is the image during the pause screen (Not Implemented)                         
      _The requirements for `pause` is that it must be named `pause` and of type `Sprite (2D and UI)`_
+
+## Building Your Asset Bundle
+In your unity project you can see if an item is in an asset bundle by looking at the bottom right corner of the window.
+![image](https://user-images.githubusercontent.com/94324518/201505631-687a2373-15dd-455d-8832-91decdb8259b.png)             
+Or by selecting the menu Window -> AssetBundle Browser                     
+![image](https://user-images.githubusercontent.com/94324518/201505512-d5d03d53-17e0-4f77-9996-53b00378898b.png)
+
