@@ -4,6 +4,8 @@
 
 A mod for Super Monkey Ball: Banana Mania. This mod adds the ability to add custom characters into the game by importing asset bundles.
 
+The example character's 3d model and animations are from [Wardd's knuckles VR-Chat model (.fbx)](https://sketchfab.com/3d-models/ugandan-knuckles-d6d71193eaf7498e81d84ec10eb2b576). I have no clue how to animate so I'm grateful this model is free (:
+
 ### Requirements
 * [Banana Mod Manager](https://github.com/MorsGames/BananaModManager)
 
